@@ -390,6 +390,39 @@ const PROJECTS = [
     "own": false
   },
   {
+    "id": "wingbeats",
+    "category": "personal",
+    "title": "One Thousands Wingbeat",
+    "titleZh": "千次振翅",
+    "type": {
+      "en": "Documentary",
+      "zh": "纪录片"
+    },
+    "role": {
+      "en": "Director of Photography / Editor / Sound Designer",
+      "zh": "摄影指导 / 剪辑 / 声音设计"
+    },
+    "image": "wingbeats-cover.jpg",
+    "description": {
+      "en": "A community documentary made with Age UK Southwark and Central Saint Martins after a series of filmmaking workshops with older people. Through Douglas’s stories, music, dance and collage, the film asks whether the history of a place can be heard through one person’s voice, and how personal memory intertwines with Jamaica’s history, culture and spirit. Co-made with Yifan Yu.",
+      "zh": "与 Age UK Southwark 和中央圣马丁合作的社区纪录片，源自一系列与长者共同参与的影像工作坊。通过 Douglas 的故事、音乐、舞蹈与拼贴，影片追问：能否通过一个人的声音，听见一个地方的历史？个人记忆又如何与牙买加的历史、文化和精神交织在一起。与 Yifan Yu 共同创作。"
+    },
+    "links": [
+      {
+        "url": "https://youtu.be/pOw0VlTF0L8",
+        "external": true,
+        "label": {
+          "en": "Watch on YouTube",
+          "zh": "在 YouTube 观看"
+        }
+      }
+    ],
+    "runtime": "11 min",
+    "selection": [],
+    "gallery": [],
+    "own": false
+  },
+  {
     "id": "umbilical-cord",
     "category": "personal",
     "title": "Umbilical Cord",

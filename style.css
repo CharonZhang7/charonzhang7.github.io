@@ -94,3 +94,6 @@ img[src$="huawei-logo.png"]{filter:brightness(0) invert(1)}
 .platform-metrics{margin-top:16px;padding-bottom:13px;border-bottom:1px solid #222}.platform-metrics .video-metrics{color:#eee}.platform-metrics .metrics-source a{text-underline-offset:3px}.platform-metrics .metrics-source a:hover{text-decoration:underline}
 
 .title-en{display:block;font-family:inherit;font-weight:400;letter-spacing:.04em;color:var(--muted)}.card-top h2 .title-en{font-size:11px;margin-top:7px}.film-header h1 .title-en{font-size:.3em;margin-top:.55em}
+
+a.card-play{display:inline-block}.external-film{display:block;position:relative;background:#000;overflow:hidden}.external-film img{display:block;width:100%;aspect-ratio:16/9;object-fit:contain;background:#000;transition:opacity .35s ease,transform .6s ease}.external-film span{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);padding:12px 20px;border:1px solid rgba(255,255,255,.85);background:rgba(0,0,0,.45);font-size:12px;letter-spacing:.04em;white-space:nowrap}.external-film:hover img{opacity:.75;transform:scale(1.015)}.external-film:hover span{background:#fff;color:#000}.personal-detail .watch-item:has(.external-film){max-width:1100px;margin:0 auto}
+.watch-links a.external-film{border:0;padding:0;margin:0;width:100%;max-width:none}
