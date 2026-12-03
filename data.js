@@ -392,7 +392,7 @@ const PROJECTS = [
   {
     "id": "wingbeats",
     "category": "personal",
-    "title": "One Thousands Wingbeat",
+    "title": "A Thousand Wingbeats",
     "titleZh": "千次振翅",
     "type": {
       "en": "Documentary",
