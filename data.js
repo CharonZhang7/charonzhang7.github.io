@@ -402,7 +402,7 @@ const PROJECTS = [
       "en": "Director of Photography / Editor / Sound Designer",
       "zh": "摄影指导 / 剪辑 / 声音设计"
     },
-    "image": "wingbeats-cover.jpg",
+    "image": "wingbeats-cover-hd.jpg",
     "description": {
       "en": "A community documentary made with Age UK Southwark and Central Saint Martins after a series of filmmaking workshops with older people. Through Douglas’s stories, music, dance and collage, the film asks whether the history of a place can be heard through one person’s voice, and how personal memory intertwines with Jamaica’s history, culture and spirit. Co-made with Yifan Yu.",
       "zh": "与 Age UK Southwark 和中央圣马丁合作的社区纪录片，源自一系列与长者共同参与的影像工作坊。通过 Douglas 的故事、音乐、舞蹈与拼贴，影片追问：能否通过一个人的声音，听见一个地方的历史？个人记忆又如何与牙买加的历史、文化和精神交织在一起。与 Yifan Yu 共同创作。"
@@ -419,8 +419,22 @@ const PROJECTS = [
     ],
     "runtime": "11 min",
     "selection": [],
-    "gallery": [],
-    "own": false
+    "gallery": [
+      "wingbeats-frame-1.jpg",
+      "wingbeats-frame-2.jpg"
+    ],
+    "own": false,
+    "film": [
+      "wingbeats-film-7086.jpg",
+      "wingbeats-film-7114.jpg",
+      "wingbeats-film-7099.jpg",
+      "wingbeats-film-7112.jpg",
+      "wingbeats-film-7116.jpg",
+      "wingbeats-film-7117.jpg",
+      "wingbeats-film-7110.jpg",
+      "wingbeats-film-7091.jpg",
+      "wingbeats-film-7106.jpg"
+    ]
   },
   {
     "id": "umbilical-cord",
